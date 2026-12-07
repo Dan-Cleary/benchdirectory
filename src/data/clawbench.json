@@ -13,7 +13,7 @@
     "direction": "higher-better",
     "scoreExplainer": "Share of the 130 v2 tasks where the agent intercepted the correct final request and passed the LLM judge. Interception rate (did it attempt the right action) is shown alongside. Higher is better."
   },
-  "retrievedAt": "2026-08-07T19:12:03.042Z",
+  "retrievedAt": "2026-12-07T20:41:24.472Z",
   "sourceGeneratedAt": "2026-05-20T00:00:00.000Z",
   "sourceDataUrl": "https://claw-bench.com/api/leaderboard.json",
   "entries": [
@@ -83,7 +83,7 @@
     },
     {
       "rank": 5,
-      "model": "deepseek-v4-flash:free",
+      "model": "deepseek-v4-flash",
       "score": 2.33,
       "display": "2.3%",
       "extras": [
@@ -99,7 +99,7 @@
     },
     {
       "rank": 6,
-      "model": "z-ai/glm-4.5-air:free",
+      "model": "z-ai/glm-4.5-air",
       "score": 2.31,
       "display": "2.3%",
       "extras": [
@@ -115,7 +115,7 @@
     },
     {
       "rank": 7,
-      "model": "minimax-m2.5:free",
+      "model": "minimax-m2.5",
       "score": 1.54,
       "display": "1.5%",
       "extras": [
