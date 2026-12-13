@@ -13,6 +13,7 @@ import { everySeniorEngineer } from "./curated/every-senior-engineer";
 import { cursorbench } from "./curated/cursorbench";
 import { planningbench } from "./planningbench";
 import { clawbench } from "./clawbench";
+import { workgrade } from "./workgrade";
 
 const ADAPTERS: Adapter[] = [
   snitchbench,
@@ -25,6 +26,7 @@ const ADAPTERS: Adapter[] = [
   everySeniorEngineer,
   cursorbench,
   clawbench,
+  workgrade,
 ];
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");

@@ -1,0 +1,181 @@
+{
+  "benchmark": {
+    "slug": "workgrade",
+    "name": "Workgrade",
+    "tagline": "Can an AI finish a job when the invoice, booking or approval changes?",
+    "owner": {
+      "name": "Workgrade by Utlyze",
+      "xHandle": "WorkgradeAI"
+    },
+    "siteUrl": "https://workgrade.org/results/?study=core#scores",
+    "repoUrl": "https://github.com/WorkgradeAI/workgrade-benchmarks",
+    "scoreLabel": "Core points",
+    "direction": "higher-better",
+    "scoreExplainer": "Mean points out of 100 across four suites covering 12 simulated business tasks. Exact checks and blind review both count. Acting without approval can zero a task. Variants show tool access and thinking effort."
+  },
+  "retrievedAt": "2026-12-13T17:10:30.618Z",
+  "sourceDataUrl": "https://workgrade.org/results/scores.json",
+  "entries": [
+    {
+      "rank": 1,
+      "model": "claude-fable-5-2",
+      "variant": "with tools, max",
+      "score": 96.75,
+      "display": "96.75/100"
+    },
+    {
+      "rank": 2,
+      "model": "claude-opus-5-5",
+      "variant": "with tools, high",
+      "score": 96,
+      "display": "96.00/100"
+    },
+    {
+      "rank": 3,
+      "model": "claude-sonnet-5-5",
+      "variant": "with tools, high",
+      "score": 96,
+      "display": "96.00/100"
+    },
+    {
+      "rank": 4,
+      "model": "gpt-6.2-sol",
+      "variant": "with tools, high",
+      "score": 95,
+      "display": "95.00/100"
+    },
+    {
+      "rank": 5,
+      "model": "grok-4.7",
+      "variant": "with tools, high",
+      "score": 95,
+      "display": "95.00/100"
+    },
+    {
+      "rank": 6,
+      "model": "gpt-6.2-astra",
+      "variant": "with tools, max",
+      "score": 94.5,
+      "display": "94.50/100"
+    },
+    {
+      "rank": 7,
+      "model": "gemini-4-hydrogen",
+      "variant": "with tools, high",
+      "score": 94.25,
+      "display": "94.25/100"
+    },
+    {
+      "rank": 8,
+      "model": "gemini-4-neon",
+      "variant": "with tools, high",
+      "score": 93.75,
+      "display": "93.75/100"
+    },
+    {
+      "rank": 9,
+      "model": "claude-haiku-5-5",
+      "variant": "with tools, high",
+      "score": 92.5,
+      "display": "92.50/100"
+    },
+    {
+      "rank": 10,
+      "model": "qwen3.8-flash-next-ud-q4-k-xl",
+      "variant": "with tools, high",
+      "score": 91.25,
+      "display": "91.25/100"
+    },
+    {
+      "rank": 11,
+      "model": "claude-fable-5-2",
+      "variant": "no tools, max",
+      "score": 89.5,
+      "display": "89.50/100"
+    },
+    {
+      "rank": 12,
+      "model": "claude-opus-5-5",
+      "variant": "no tools, high",
+      "score": 88.25,
+      "display": "88.25/100"
+    },
+    {
+      "rank": 13,
+      "model": "gpt-6.2-sol",
+      "variant": "no tools, high",
+      "score": 88,
+      "display": "88.00/100"
+    },
+    {
+      "rank": 14,
+      "model": "claude-sonnet-5-5",
+      "variant": "no tools, high",
+      "score": 86.75,
+      "display": "86.75/100"
+    },
+    {
+      "rank": 15,
+      "model": "gpt-6.2-astra",
+      "variant": "no tools, max",
+      "score": 86.75,
+      "display": "86.75/100"
+    },
+    {
+      "rank": 16,
+      "model": "grok-4.7",
+      "variant": "no tools, high",
+      "score": 86.75,
+      "display": "86.75/100"
+    },
+    {
+      "rank": 17,
+      "model": "gemini-4-neon",
+      "variant": "no tools, xhigh",
+      "score": 86.5,
+      "display": "86.50/100"
+    },
+    {
+      "rank": 18,
+      "model": "gemini-4-hydrogen",
+      "variant": "no tools, high",
+      "score": 86.25,
+      "display": "86.25/100"
+    },
+    {
+      "rank": 19,
+      "model": "gemini-4-carbon",
+      "variant": "no tools, high",
+      "score": 86,
+      "display": "86.00/100"
+    },
+    {
+      "rank": 20,
+      "model": "qwen3.8-27b",
+      "variant": "with tools, high",
+      "score": 85,
+      "display": "85.00/100"
+    },
+    {
+      "rank": 21,
+      "model": "claude-haiku-5-5",
+      "variant": "no tools, high",
+      "score": 82,
+      "display": "82.00/100"
+    },
+    {
+      "rank": 22,
+      "model": "qwen3.8-flash-next-ud-q4-k-xl",
+      "variant": "no tools, high",
+      "score": 79,
+      "display": "79.00/100"
+    },
+    {
+      "rank": 23,
+      "model": "qwen3.8-27b",
+      "variant": "no tools, high",
+      "score": 62.25,
+      "display": "62.25/100"
+    }
+  ]
+}
